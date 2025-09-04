@@ -1,0 +1,13 @@
+{
+    "providers": [
+        {"type": "bitmap", "file": "magecraft:item/ui/tags/1_anniversary_tag.png", "ascent": 8, "height": 9, "chars": ["\uE110"]},
+        {"type": "bitmap", "file": "magecraft:item/ui/tags/ice_cream.png", "ascent": 8, "height": 9, "chars": ["\uE111"]},
+        {"type": "bitmap", "file": "magecraft:item/ui/tags/beach_ball.png", "ascent": 8, "height": 9, "chars": ["\uE112"]},
+        {"type": "bitmap", "file": "magecraft:item/ui/heart.png", "ascent": 8, "height": 9, "chars": ["\uE113"]},
+        {"type": "bitmap", "file": "magecraft:item/ui/tags/s2.png", "ascent": 8, "height": 9, "chars": ["\uE114"]},
+        {"type": "bitmap", "file": "magecraft:item/ui/tags/white_heart.png", "ascent": 8, "height": 9, "chars": ["\uE115"]},
+        {"type": "bitmap", "file": "magecraft:item/ui/tags/blue_heart.png", "ascent": 8, "height": 9, "chars": ["\uE116"]},
+        {"type": "bitmap", "file": "magecraft:item/ui/tags/pink_heart.png", "ascent": 8, "height": 9, "chars": ["\uE117"]},
+        {"type": "bitmap", "file": "magecraft:item/ui/tags/ring.png", "ascent": 8, "height": 9, "chars": ["\uE118"]}
+    ]
+}

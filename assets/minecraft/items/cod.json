@@ -1,0 +1,62 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "entries": [
+      {"threshold": 1,"model": {"type": "model","model": "magecraft:item/fish/common/bluegill"}},
+      {"threshold": 2,"model": {"type": "model","model": "magecraft:item/fish/common/minnow"}},
+      {"threshold": 3,"model": {"type": "model","model": "magecraft:item/fish/common/perch"}},
+      {"threshold": 4,"model": {"type": "model","model": "magecraft:item/fish/common/rudd"}},
+      {"threshold": 5,"model": {"type": "model","model": "magecraft:item/fish/common/belvica"}},
+      {"threshold": 6,"model": {"type": "model","model": "magecraft:item/fish/common/catfish"}},
+      {"threshold": 7,"model": {"type": "model","model": "magecraft:item/fish/common/carp"}},
+      {"threshold": 8,"model": {"type": "model","model": "magecraft:item/fish/common/herring"}},
+      {"threshold": 9,"model": {"type": "model","model": "magecraft:item/fish/common/sunfish"}},
+      {"threshold": 10,"model": {"type": "model","model": "magecraft:item/fish/common/walleye"}},
+      {"threshold": 11,"model": {"type": "model","model": "magecraft:item/fish/common/shiner"}},
+
+
+      {"threshold": 100,"model": {"type": "model","model": "magecraft:item/fish/uncommon/trout"}},
+      {"threshold": 101,"model": {"type": "model","model": "magecraft:item/fish/uncommon/bass"}},
+      {"threshold": 102,"model": {"type": "model","model": "magecraft:item/fish/uncommon/pike"}},
+      {"threshold": 103,"model": {"type": "model","model": "magecraft:item/fish/uncommon/snapper"}},
+      {"threshold": 104,"model": {"type": "model","model": "magecraft:item/fish/uncommon/spined_loach"}},
+      {"threshold": 105,"model": {"type": "model","model": "magecraft:item/fish/uncommon/tarakihi"}},
+      {"threshold": 106,"model": {"type": "model","model": "magecraft:item/fish/uncommon/gar"}},
+
+
+      {"threshold": 200,"model": {"type": "model","model": "magecraft:item/fish/rare/king_salmon"}},
+      {"threshold": 201,"model": {"type": "model","model": "magecraft:item/fish/rare/yellowfin_tuna"}},
+      {"threshold": 202,"model": {"type": "model","model": "magecraft:item/fish/rare/dory"}},
+      {"threshold": 203,"model": {"type": "model","model": "magecraft:item/fish/rare/monkfish"}},
+      {"threshold": 204,"model": {"type": "model","model": "magecraft:item/fish/rare/sturgeon"}},
+      {"threshold": 205,"model": {"type": "model","model": "magecraft:item/fish/rare/lionfish"}},
+      {"threshold": 206,"model": {"type": "model","model": "magecraft:item/fish/rare/zander"}},
+
+
+      {"threshold": 300,"model": {"type": "model","model": "magecraft:item/fish/epic/neptune_grouper"}},
+      {"threshold": 301,"model": {"type": "model","model": "magecraft:item/fish/epic/pirannha"}},
+      {"threshold": 302,"model": {"type": "model","model": "magecraft:item/fish/epic/dentex"}},
+      {"threshold": 303,"model": {"type": "model","model": "magecraft:item/fish/epic/swamp_trout"}},
+      {"threshold": 304,"model": {"type": "model","model": "magecraft:item/fish/epic/conefish"}},
+      {"threshold": 305,"model": {"type": "model","model": "magecraft:item/fish/epic/flathead_catfish"}},
+      {"threshold": 306,"model": {"type": "model","model": "magecraft:item/fish/epic/amethyst_angler"}},
+
+
+      {"threshold": 400,"model": {"type": "model","model": "magecraft:item/fish/legendary/fish_skeleton"}},
+      {"threshold": 401,"model": {"type": "model","model": "magecraft:item/fish/legendary/quantum_fish"}},
+      {"threshold": 402,"model": {"type": "model","model": "magecraft:item/fish/legendary/anglerfish"}},
+      {"threshold": 403,"model": {"type": "model","model": "magecraft:item/fish/legendary/redeye_bass"}},
+      {"threshold": 404,"model": {"type": "model","model": "magecraft:item/fish/legendary/yellowtail_amberjack"}},
+
+
+      {"threshold": 500,"model": {"type": "model","model": "magecraft:item/fish/magical/clown_triggerfish"}},
+      {"threshold": 501,"model": {"type": "model","model": "magecraft:item/fish/magical/rainbow_fish"}},
+      {"threshold": 502,"model": {"type": "model","model": "magecraft:item/fish/magical/barreleye_fish"}}
+    ],
+    "fallback": {
+      "type": "model",
+      "model": "item/cod"
+    }
+  }
+}

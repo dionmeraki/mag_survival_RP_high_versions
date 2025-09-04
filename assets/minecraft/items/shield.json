@@ -1,0 +1,48 @@
+{
+    "model": {
+        "type": "condition",
+        "property": "using_item",
+        "on_true": {
+            "type": "range_dispatch",
+            "property": "custom_model_data",
+            "entries": [
+                {
+                    "threshold": 1,
+                    "model": {
+                        "model": "magecraft:item/tools/anniversary/anniversary_shield_blocking",
+                        "type": "model",
+                        "tints": []
+                    }
+                }
+            ],
+            "fallback": {
+                "type": "special",
+                "model": {
+                    "type": "shield"
+                },
+                "base": "item/shield_blocking"
+            }
+        },
+        "on_false": {
+            "type": "range_dispatch",
+            "property": "custom_model_data",
+            "entries": [
+                {
+                    "threshold": 1,
+                    "model": {
+                        "model": "magecraft:item/tools/anniversary/anniversary_shield",
+                        "type": "model",
+                        "tints": []
+                    }
+                }
+            ],
+            "fallback": {
+                "type": "special",
+                "model": {
+                    "type": "shield"
+                },
+                "base": "item/shield"
+            }
+        }
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "sources": [
+        {"type": "directory", "source": "magecraft", "prefix": "magecraft/"},
+        {"type": "directory", "source": "item", "prefix": "item/"},
+        {"type": "directory", "source": "armor", "prefix": "armor/"},
+        {"type": "directory", "source": "tools", "prefix": "tools/"},
+        {"type": "directory", "source": "fish", "prefix": "fish/"},
+        {"type": "directory", "source": "ui", "prefix": "ui/"},
+        {"type": "directory", "source": "tags", "prefix": "tags/"},
+        {"type": "directory", "source": "common", "prefix": "common/"},
+        {"type": "directory", "source": "uncommon", "prefix": "uncommon/"},
+        {"type": "directory", "source": "rare", "prefix": "rare/"},
+        {"type": "directory", "source": "summer", "prefix": "summer/"},
+        {"type": "directory", "source": "epic", "prefix": "epic/"},
+        {"type": "directory", "source": "legendary", "prefix": "legendary/"},
+        {"type": "directory", "source": "magical", "prefix": "magical/"},
+        {"type": "directory", "source": "anniversary", "prefix": "anniversary/"}
+    ]
+}

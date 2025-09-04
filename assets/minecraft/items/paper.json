@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "entries": [
+      {"threshold": 1,"model": {"type": "model","model": "magecraft:item/ui/tags/1_anniversary_tag"}},
+      {"threshold": 2,"model": {"type": "model","model": "magecraft:item/ui/tags/ice_cream"}},
+      {"threshold": 3,"model": {"type": "model","model": "magecraft:item/ui/tags/beach_ball"}},
+      {"threshold": 4,"model": {"type": "model","model": "magecraft:item/ui/tags/s2"}},
+      {"threshold": 5,"model": {"type": "model","model": "magecraft:item/ui/tags/white_heart"}},
+      {"threshold": 6,"model": {"type": "model","model": "magecraft:item/ui/tags/blue_heart"}},
+      {"threshold": 7,"model": {"type": "model","model": "magecraft:item/ui/tags/pink_heart"}},
+      {"threshold": 8,"model": {"type": "model","model": "magecraft:item/ui/tags/ring"}},
+
+      {"threshold": 200,"model": {"type": "model","model": "magecraft:item/ui/joinmessage"}},
+
+
+      {"threshold": 500,"model": {"type": "model","model": "magecraft:item/items/mob_cage"}},
+      {"threshold": 501,"model": {"type": "model","model": "magecraft:item/items/golden_mob_cage"}},
+      {"threshold": 505,"model": {"type": "model","model": "magecraft:item/items/fish_journal"}}
+    ],
+    "fallback": {
+      "type": "model",
+      "model": "item/paper"
+    }
+  }
+}
